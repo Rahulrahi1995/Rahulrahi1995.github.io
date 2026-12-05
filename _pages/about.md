@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am Rahul Kumar Yadav, a researcher interested in condensed matter physics and computational physics, with a further interest in psychology and cognitive science.
+I am Rahul Kumar Yadav, a researcher interested in condensed matter physics and computational physics.
 
 ## Research interests
 
