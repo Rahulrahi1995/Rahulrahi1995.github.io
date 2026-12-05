@@ -5,32 +5,27 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<p><a href="https://scholar.google.com/citations?user=A0-ZQVsAAAAJ&hl=en">View my Google Scholar profile</a></p>
 
-{% include base_path %}
+<h2>2026</h2>
+<ul>
+<li><b>R. K. Yadav</b>, M. Dhamodaran, R. Gupta, "Unravelling the local structure and magnetic dynamics of Cu-doped MnV<sub>2</sub>O<sub>4</sub>," <i>Journal of Physics: Condensed Matter</i> (2026).</li>
+<li><b>R. K. Yadav</b>, M. Dhamodaran, S. Choudhary, M. Singha, R. Gupta, "Ferrimagnetism and Electronic Structure Properties of Frustrated Vanadate Spinel Cu-incorporated MnV<sub>2</sub>O<sub>4</sub>," <i>Journal of Alloys and Compounds</i>, 190501 (2026).</li>
+<li>M. Dhamodaran, <b>R. K. Yadav</b>, N. Raja, R. Karuppannan, R. Gupta, "Probing the local atomic structure and magnetism in Iron and manganese co-doped indium oxide Nanocubes using XAS and DFT," <i>Journal of Magnetism and Magnetic Materials</i>, 173814 (2026).</li>
+</ul>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<h2>2025</h2>
+<ul>
+<li>M. Dhamodaran, <b>R. K. Yadav</b>, R. Gupta, "Ferromagnetism in In<sub>2</sub>O<sub>3</sub>-based nanostructures: A review on structure, shape, electronic structure, magnetic properties, DFT modeling and applications," <i>Journal of Magnetism and Magnetic Materials</i> <b>616</b>, 172815 (2025).</li>
+</ul>
 
+<h2>2024</h2>
+<ul>
+<li>H. K. Trivedi, <b>R. K. Yadav</b>, A. Meshram, R. Gupta, "Removal of encapsulant ethylene-vinyl acetate for recycling of photovoltaic modules: Hansen solubility parameters analysis," <i>Process Safety and Environmental Protection</i> <b>186</b>, 1397-1409 (2024).</li>
+</ul>
 
-
+<h2>2023</h2>
+<ul>
+<li>M. Singha, <b>R. K. Yadav</b>, S. Choudhary, C. Kapoor, R. Gupta, "Doping induced tailoring of properties in polycrystalline spinel vanadate MnV<sub>2</sub>O<sub>4</sub>," <i>Materials Today Communications</i> <b>35</b>, 105602 (2023).</li>
+<li>M. Dhamodaran, <b>R. K. Yadav</b>, R. Karuppannan, M. Ramaswamy, D. W. Boukhvalov, A. K. Yadav, R. Gupta, "Dopant-activated magnetism and local structure properties of cubic shape Co, Mn: In<sub>2</sub>O<sub>3</sub>," <i>Materials Science in Semiconductor Processing</i> <b>168</b>, 107818 (2023).</li>
+</ul>
