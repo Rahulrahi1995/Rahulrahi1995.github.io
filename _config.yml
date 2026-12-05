@@ -5,12 +5,12 @@ title                    : "Rahul Kumar Yadav"
 title_separator          : "-"
 name                     : &name "Rahul Kumar Yadav"
 description              : &description "Rahul Kumar Yadav - Researcher"
-url                      : https://rahulrahi1995.github.io
+url                      : https://rahul-k-yadav.github.io
 baseurl                  : ""
-repository               : "Rahulrahi1995/Rahulrahi1995.github.io"
+repository               : "rahul-k-yadav/rahul-k-yadav.github.io"
 
 # Site Author
-author:
+author:              
   avatar           : "myphoto.jpg"
   name             : "Rahul Kumar Yadav"
   pronouns         :
@@ -36,7 +36,7 @@ author:
   bitbucket        :
   codepen          :
   dribbble         :
-  github           : "Rahulrahi1995"
+  github           : "rahul-k-yadav"
   kaggle           :
   stackoverflow    :
 
