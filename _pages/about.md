@@ -16,7 +16,6 @@ I am Rahul Kumar Yadav, a researcher interested in condensed matter physics and 
 - Topological and Weyl materials
 - Altermagnets
 - Materials for quantum computing
-- Psychology and cognitive science
 
 ## What you will find here
 
